@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 bindgen = "0.69"
+font8x8 = "0.3.1"
 minifb = "0.24"
 
 [build-dependencies]

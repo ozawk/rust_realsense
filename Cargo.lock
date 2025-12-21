@@ -164,6 +164,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3a3076410a55c90011c298b04d0cfa770b00fa04e1e3c97d3f6c9de105a03844"
 
 [[package]]
+name = "font8x8"
+version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "875488b8711a968268c7cf5d139578713097ca4635a76044e8fe8eedf831d07e"
+
+[[package]]
 name = "futures"
 version = "0.3.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -525,16 +531,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "realsense"
-version = "0.1.0"
-dependencies = [
- "bindgen 0.69.5",
- "bindgen 0.71.1",
- "minifb",
- "pkg-config",
-]
-
-[[package]]
 name = "redox_syscall"
 version = "0.5.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -571,6 +567,17 @@ name = "regex-syntax"
 version = "0.8.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7a2d987857b319362043e95f5353c0535c1f58eec5336fdfcf626430af7def58"
+
+[[package]]
+name = "rust_realsense"
+version = "0.1.0"
+dependencies = [
+ "bindgen 0.69.5",
+ "bindgen 0.71.1",
+ "font8x8",
+ "minifb",
+ "pkg-config",
+]
 
 [[package]]
 name = "rustc-hash"
